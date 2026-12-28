@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AImunich20/macscreen-releases/releases/latest/download/MacScreen-Setup.exe"><img src="https://img.shields.io/badge/Windows-MacScreen--Setup.exe-ff8a3d?style=for-the-badge&labelColor=1c1e21" alt="Download for Windows"></a>
-  <a href="https://github.com/AImunich20/macscreen-releases/releases/latest/download/MacScreen.dmg"><img src="https://img.shields.io/badge/macOS-MacScreen.dmg-ff8a3d?style=for-the-badge&labelColor=1c1e21" alt="Download for macOS"></a>
+  <a href="https://github.com/AImunich20/macscreen-releases/releases/latest/download/MacScreen-Setup.exe"><img src="https://img.shields.io/badge/Windows-MacScreen--Setup.exe-1abd99?style=for-the-badge&labelColor=0b0c0c" alt="Download for Windows"></a>
+  <a href="https://github.com/AImunich20/macscreen-releases/releases/latest/download/MacScreen.dmg"><img src="https://img.shields.io/badge/macOS-MacScreen.dmg-1abd99?style=for-the-badge&labelColor=0b0c0c" alt="Download for macOS"></a>
 </p>
 
 <p align="center">
@@ -29,6 +29,7 @@ macOS จึงเห็น PC เป็นจอจริงอีกหนึ�
 | | |
 |---|---|
 | **จัดวางได้เหมือนจอจริง** | ลากตำแหน่งจอ ตั้งจอหลัก สะท้อนจอ เลือกความละเอียดและสเกล Retina แล้ว macOS จำค่าให้แยกตาม PC แต่ละเครื่อง |
+| **ลากจัดจอได้ในแอป** | หน้าตั้งค่าแบบ Ubuntu ลากจอ PC ไปซ้าย ขวา บน หรือล่างของ Mac บน Mac มีผลทันที บน PC มีผลเมื่อเชื่อมต่อ |
 | **คมระดับพิกเซล** | ส่งตามความละเอียดจริงของจอ PC แบบ 1:1 สูงสุด 4K และเมื่อภาพหยุดนิ่งจะส่งซ้ำจนตัวหนังสือคมเต็มที่ |
 | **หน่วงต่ำ** | เข้ารหัสและถอดรหัสด้วย GPU ไม่มีคิวสะสม ถ้าเครือข่ายช้าจะข้ามเฟรมเก่าและส่งภาพล่าสุดเสมอ |
 | **เสียงมาด้วย** | เสียงของ Mac ออกที่ PC และปิดลำโพง Mac ให้ระหว่างใช้งาน |

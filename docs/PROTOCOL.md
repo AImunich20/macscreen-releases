@@ -32,12 +32,12 @@ Nonce = 4 zero bytes + u64 counter, one counter per direction, from 0. Plaintext
 | type | dir | meaning |
 |------|-----|---------|
 | 0x10 PAIR_OK | both | "my user accepted" (sent at once when a saved key was used) |
-| 0x11 CONFIG  | PC→Mac | text: `w h hz mmw mmh hidpi codecs codec quality fps audio mode name` |
+| 0x11 CONFIG  | PC→Mac | text: `w h hz mmw mmh hidpi codecs codec quality fps audio mode pos name` |
 | 0x12 KEYFRAME| PC→Mac | send a keyframe |
 | 0x13 ACK     | PC→Mac | u32 frameId, sent once the frame has been presented |
-| 0x14 MODE    | PC→Mac | text: `mode` = extend / main / mirror / mirrorpc |
+| 0x14 MODE    | PC→Mac | text: `mode` = extend / main / mirror / mirrorpc, `pos` = left / right / top / bottom (either may be absent) |
 | 0x15 PONG    | PC→Mac | u64 echo |
-| 0x21 STATUS  | Mac→PC | text: `mode w h codec fps mbps latency rtt error` |
+| 0x21 STATUS  | Mac→PC | text: `mode pos w h codec fps mbps latency rtt error` |
 | 0x22 VIDEO   | Mac→PC | u32 frameId, u8 flags (bit0 key), u8 codec (1 H.264, 2 HEVC), u16 w, u16 h, Annex-B data |
 | 0x23 AUDIO   | Mac→PC | s16le stereo 48 kHz |
 | 0x25 PING    | Mac→PC | u64 |
